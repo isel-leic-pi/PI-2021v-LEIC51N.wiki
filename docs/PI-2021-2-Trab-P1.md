@@ -77,7 +77,7 @@ A aplicação servidora deve ser constituída por <u>pelo menos</u> 5 módulos N
 * <code>trinkas-server.js</code> - ficheiro que constitui o ponto de entrada na aplicação servidora
 * <code>trinkas-web-api.js</code> -  implementação dos rotas HTTP que constituem a API REST da aplicação Web
 * <code>trinkas-services.js</code> - implementação da lógica de cada uma das funcionalidades da aplicação
-* <code>spoonacular-data.js</code> - acesso à API IGDB.
+* <code>spoonacular-data.js</code> - acesso à API SPOONACULAR.
 * <code>trinkas-db.js</code> - acesso ao repositório em memória.
 
 As dependência entre estes módulos é a seguinte:
